@@ -3,7 +3,7 @@
 .flexlayer2 {display: flex;}
 .flexlayer3 {display: flex;}
 .flexlayer4 {display: flex;}
-img { padding-left: 120px; padding-top: 120px; }
+img { padding-left: 120px; padding-top: 150px; }
 .yes {padding: 2px; padding-left: 10px; padding-top: 20px; height: 300px; width: 360px;}
 .no {padding: 2px; padding-left: 10px; padding-top: 20px; }
 h2{color: white; text-align: center; background-color: teal;}
